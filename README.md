@@ -16,7 +16,7 @@ python calculadora.py
 
 - Suma de dos numeros
 - Resta de dos numeros
-- Multiplicasion de dos numeros
+- Multiplicación de dos numeros
 - Division de dos numeros
 
 ## Contribuir
